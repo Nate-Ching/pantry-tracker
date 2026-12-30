@@ -184,3 +184,6 @@ venv/
 # OS Thumbnails
 .DS_Store
 Thumbs.db
+.idea/
+.venv/
+.env
